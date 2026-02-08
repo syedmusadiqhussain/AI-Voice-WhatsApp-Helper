@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+twilio
+openai
+google-generativeai
+pydub
+requests
+python-dotenv
+pydantic
+pydantic-settings
+python-multipart
+loguru
+gTTS
+aiofiles

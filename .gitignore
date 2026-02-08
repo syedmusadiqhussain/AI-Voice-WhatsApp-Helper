@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv
+*.log
+.DS_Store
+ngrok.exe
+ngrok.zip
+*.wav
+*.ogg
+temp_*
+static/audio/
